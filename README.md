@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/YourSensei21/LeetCODE/tree/master/0039-combination-sum) |
 | [0041-first-missing-positive](https://github.com/YourSensei21/LeetCODE/tree/master/0041-first-missing-positive) |
 | [0066-plus-one](https://github.com/YourSensei21/LeetCODE/tree/master/0066-plus-one) |
+| [0078-subsets](https://github.com/YourSensei21/LeetCODE/tree/master/0078-subsets) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/YourSensei21/LeetCODE/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0128-longest-consecutive-sequence](https://github.com/YourSensei21/LeetCODE/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/YourSensei21/LeetCODE/tree/master/0136-single-number) |
@@ -226,6 +227,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/YourSensei21/LeetCODE/tree/master/0039-combination-sum) |
+| [0078-subsets](https://github.com/YourSensei21/LeetCODE/tree/master/0078-subsets) |
 | [0113-path-sum-ii](https://github.com/YourSensei21/LeetCODE/tree/master/0113-path-sum-ii) |
 ## Graph Theory
 |  |
@@ -286,6 +288,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/YourSensei21/LeetCODE/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/YourSensei21/LeetCODE/tree/master/0136-single-number) |
 | [0190-reverse-bits](https://github.com/YourSensei21/LeetCODE/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/YourSensei21/LeetCODE/tree/master/0191-number-of-1-bits) |
